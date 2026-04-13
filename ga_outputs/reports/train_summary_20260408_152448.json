@@ -1,0 +1,66 @@
+{
+  "artifacts": {
+    "best_latest": "/home/gabriel/Documents/ucb/SisIntel/Py/Rumania/Minimax/08_3enRaya (4)/08_3enRaya/ga_outputs/weights/best_latest.json",
+    "best_snapshot": "/home/gabriel/Documents/ucb/SisIntel/Py/Rumania/Minimax/08_3enRaya (4)/08_3enRaya/ga_outputs/weights/best_20260408_152448.json",
+    "history_csv": "/home/gabriel/Documents/ucb/SisIntel/Py/Rumania/Minimax/08_3enRaya (4)/08_3enRaya/ga_outputs/history/history_20260408_152448.csv"
+  },
+  "best_weights": {
+    "amenaza_propia": 117,
+    "amenaza_rival": 78,
+    "centro": 8,
+    "doble_amenaza_propia": 11,
+    "doble_amenaza_rival": 77,
+    "esquina": 3,
+    "iniciativa": 0,
+    "linea_enemiga_factor": 4,
+    "linea_exponente": 4,
+    "linea_factor": 2,
+    "linea_vacia_bonus": 0,
+    "linea_vacia_penal": 3,
+    "terminal_gana": 119557,
+    "terminal_pierde": -94607
+  },
+  "history_last": {
+    "avg_fitness": 1.8931599962309582,
+    "best_draws": 3,
+    "best_fitness": 2.1080159924424824,
+    "best_losses": 0,
+    "best_points": 12,
+    "best_weights": {
+      "amenaza_propia": 117,
+      "amenaza_rival": 78,
+      "centro": 8,
+      "doble_amenaza_propia": 11,
+      "doble_amenaza_rival": 77,
+      "esquina": 3,
+      "iniciativa": 0,
+      "linea_enemiga_factor": 4,
+      "linea_exponente": 4,
+      "linea_factor": 2,
+      "linea_vacia_bonus": 0,
+      "linea_vacia_penal": 3,
+      "terminal_gana": 119557,
+      "terminal_pierde": -94607
+    },
+    "best_wins": 3,
+    "diversity": 3242.629766950034,
+    "generation": 4
+  },
+  "meta": {
+    "altura": 2,
+    "best_fitness": 2.1080159924424824,
+    "best_points": 12,
+    "best_record": {
+      "draws": 3,
+      "games": 6,
+      "losses": 0,
+      "wins": 3
+    },
+    "games_per_opponent": 1,
+    "generations": 4,
+    "n": 4,
+    "population_size": 8,
+    "profile": "rapido",
+    "seed": 42
+  }
+}

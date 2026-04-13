@@ -1,0 +1,64 @@
+{
+  "altura": 2,
+  "games_per_pair": 1,
+  "n": 4,
+  "notes": {
+    "crossing_agent_status": "no_apto_para_optimizar_AgenteTresEnRaya",
+    "reason": [
+      "fitness sintetica no ligada a resultados de juego",
+      "genes no mapeados a pesos_eval",
+      "efectos laterales al importar por ejecucion automatica"
+    ]
+  },
+  "table": [
+    {
+      "agent": "ga_best",
+      "avg_nodos_por_turno": 460.89476010101004,
+      "avg_points": 2.0,
+      "avg_time_per_turn": 0.29702522425815975,
+      "draws": 3,
+      "games": 6,
+      "losses": 0,
+      "points": 12,
+      "win_rate": 0.5,
+      "wins": 3
+    },
+    {
+      "agent": "preset_defensivo",
+      "avg_nodos_por_turno": 442.2933080808081,
+      "avg_points": 1.5,
+      "avg_time_per_turn": 0.29287486931063095,
+      "draws": 3,
+      "games": 6,
+      "losses": 1,
+      "points": 9,
+      "win_rate": 0.3333333333333333,
+      "wins": 2
+    },
+    {
+      "agent": "preset_balanceado",
+      "avg_nodos_por_turno": 450.9964015151515,
+      "avg_points": 1.0,
+      "avg_time_per_turn": 0.309396083014352,
+      "draws": 3,
+      "games": 6,
+      "losses": 2,
+      "points": 6,
+      "win_rate": 0.16666666666666666,
+      "wins": 1
+    },
+    {
+      "agent": "preset_agresivo",
+      "avg_nodos_por_turno": 496.91780303030305,
+      "avg_points": 0.5,
+      "avg_time_per_turn": 0.36865743188297045,
+      "draws": 3,
+      "games": 6,
+      "losses": 3,
+      "points": 3,
+      "win_rate": 0.0,
+      "wins": 0
+    }
+  ],
+  "weights_file": "/home/gabriel/Documents/ucb/SisIntel/Py/Rumania/Minimax/08_3enRaya (4)/08_3enRaya/ga_outputs/weights/best_latest.json"
+}

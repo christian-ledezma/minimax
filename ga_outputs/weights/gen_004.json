@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-04-08T19:24:48.615385+00:00",
+  "meta": {
+    "fitness": 2.1080159924424824,
+    "generation": 4,
+    "profile": "rapido",
+    "seed": 42
+  },
+  "schema": "agente_tres_en_raya_weights_v1",
+  "weights": {
+    "amenaza_propia": 117,
+    "amenaza_rival": 78,
+    "centro": 8,
+    "doble_amenaza_propia": 11,
+    "doble_amenaza_rival": 77,
+    "esquina": 3,
+    "iniciativa": 0,
+    "linea_enemiga_factor": 4,
+    "linea_exponente": 4,
+    "linea_factor": 2,
+    "linea_vacia_bonus": 0,
+    "linea_vacia_penal": 3,
+    "terminal_gana": 119557,
+    "terminal_pierde": -94607
+  }
+}
